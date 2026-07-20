@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+  }
+}
+
+/* Custom glass and mesh gradient styles */
+.mesh-gradient {
+  background-color: #0b1326;
+  background-image: 
+    radial-gradient(at 0% 0%, hsla(253,16%,7%,1) 0, transparent 50%), 
+    radial-gradient(at 50% 0%, hsla(225,39%,30%,1) 0, transparent 50%), 
+    radial-gradient(at 100% 0%, hsla(339,49%,30%,1) 0, transparent 50%), 
+    radial-gradient(at 0% 100%, hsla(253,16%,7%,1) 0, transparent 50%), 
+    radial-gradient(at 100% 100%, hsla(225,39%,30%,1) 0, transparent 50%);
+}
+
+.floating-blob {
+  position: absolute;
+  filter: blur(120px);
+  border-radius: 50%;
+  z-index: -1;
+}
+
+.glass-card {
+  background: rgba(23, 31, 51, 0.4);
+  backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+.neumorphic-input {
+  background: rgba(6, 14, 32, 0.4);
+  box-shadow: inset 4px 4px 8px rgba(0, 0, 0, 0.5), 
+              inset -2px -2px 6px rgba(255, 255, 255, 0.05);
+  transition: all 0.3s ease;
+}
+
+.neumorphic-input:focus {
+  box-shadow: inset 2px 2px 4px rgba(0, 0, 0, 0.6), 
+              inset -1px -1px 3px rgba(255, 255, 255, 0.02),
+              0 0 15px rgba(195, 192, 255, 0.15);
+  border-color: rgba(195, 192, 255, 0.3);
+}
+
+.btn-pressed:active {
+  box-shadow: inset 6px 6px 12px rgba(0, 0, 0, 0.4), 
+              inset -4px -4px 8px rgba(255, 255, 255, 0.1);
+  transform: scale(0.98);
+}
+
+.neumorph-inset {
+  box-shadow: inset 4px 4px 8px rgba(0, 0, 0, 0.4), 
+              inset -2px -2px 6px rgba(255, 255, 255, 0.05);
+}
+
+.neumorph-btn {
+  box-shadow: 6px 6px 12px rgba(0, 0, 0, 0.4), 
+              -2px -2px 8px rgba(255, 255, 255, 0.05);
+}
+
+.neumorph-btn:active {
+  box-shadow: inset 4px 4px 8px rgba(0, 0, 0, 0.4), 
+              inset -2px -2px 6px rgba(255, 255, 255, 0.05);
+  transform: scale(0.96);
+}
+
+/* Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+}
+

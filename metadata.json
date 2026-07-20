@@ -1,0 +1,6 @@
+{
+  "name": "LuminaTask",
+  "description": "An offline-first focus and productivity dashboard with real-time database synchronization, Google authentication, and customizable themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
